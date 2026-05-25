@@ -1,0 +1,18 @@
+# Временные папки сборки
+SotaVPN.AppDir/
+tmp_extract/
+libayatana-extract/
+deb-extract/
+ffi-extract/
+usr/
+.sentry-native/
+
+# Скачанные пакеты и сборочные утилиты
+appimagetool
+*.rpm
+*.deb
+*.zst
+*.cpio
+
+# Финальный AppImage
+SotaVPN-x86_64.AppImage
